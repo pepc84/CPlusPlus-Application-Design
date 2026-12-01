@@ -29,3 +29,16 @@ I researched PyTorch, an open-source machine learning framework used to build an
 PyTorch uses C++ in its underlying libraries, including ATen and LibTorch. C++ contributes efficient tensor calculations, memory management, and CPU and GPU execution. This helps PyTorch perform computationally intensive operations efficiently.
 
 Reference: https://docs.pytorch.org/cppdocs/
+
+## Module 11: Application Showcase
+
+The presentation for my Library Management System is saved in the Module11-Showcase folder.
+
+Open Module11-Showcase/Library-Management-System.pdf to view the presentation.
+
+## Module 13: Mini Project
+
+The Library Management System source code and book data are located in Module13-MiniProject.
+
+- main.cpp contains the application code.
+- books.txt stores the book records.
