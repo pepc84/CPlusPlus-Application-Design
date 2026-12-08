@@ -8,3 +8,4 @@
 8|The Little Prince|Antoine de Saint-Exupery|200
 
 9|The Catcher in the Rye|J. D. Salinger|65
+10|The C++ Programming Language|Bjarne Stroustrup|1
