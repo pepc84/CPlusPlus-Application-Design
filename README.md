@@ -1,4 +1,5 @@
 # CPlusPlus-Application-Design
+
 My C++ Application Design class projects and assignments.
 
 ## Module 08: Input Validation
@@ -21,6 +22,7 @@ I propose adding an AI-powered search feature.
 4. Where AI fits: The application sends the request and record data to an AI model, receives the result, validates it, and displays it.
 
 A mock version can simulate this feature without using a real AI service.
+
 ## Module 10: The Future of Application Development with AI
 
 Five years from now, my Library Management System could use AI to make managing books and helping users easier.
@@ -39,19 +41,28 @@ Five years from now, my Library Management System could use AI to make managing 
 **Conclusion:**
 
 AI could make the Library Management System more useful by automating repetitive tasks and helping users find books. However, human developers should remain responsible for security, testing, and important decisions to make sure the application is reliable.
-## Module 12: PyTorch Research
-
-I researched PyTorch, an open-source machine learning framework used to build and train AI models.
-
-PyTorch uses C++ in its underlying libraries, including ATen and LibTorch. C++ contributes efficient tensor calculations, memory management, and CPU and GPU execution. This helps PyTorch perform computationally intensive operations efficiently.
-
-Reference: https://docs.pytorch.org/cppdocs/
 
 ## Module 11: Application Showcase
 
 The presentation for my Library Management System is saved in the Module11-Showcase folder.
 
 Open Module11-Showcase/Library-Management-System.pdf to view the presentation.
+
+## Module 12: C++ & AI
+
+I researched PyTorch, an open-source machine learning framework used to build and train AI models.
+
+PyTorch uses C++ in its underlying libraries, including ATen and LibTorch. C++ contributes efficient tensor calculations, memory management, and CPU and GPU execution. This helps PyTorch perform computationally intensive operations efficiently.
+
+**Performance-Focused Feature: Binary Search**
+
+I added a performance-focused feature to my records application using binary search.
+
+The application keeps records sorted by ID and uses binary search to find records. Instead of checking every record one by one, binary search repeatedly divides the search range in half. This gives a lookup time of O(log n) instead of O(n).
+
+This feature is used when searching for records, checking for duplicate IDs, and finding records to delete. The application also uses lower_bound() to insert new records in the correct sorted position.
+
+Reference: https://docs.pytorch.org/cppdocs/
 
 ## Module 13: Mini Project
 
