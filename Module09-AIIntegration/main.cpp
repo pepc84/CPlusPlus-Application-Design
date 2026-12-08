@@ -395,14 +395,17 @@ int main()
         httplib::Client gemini(geminiUrl);
         gemini.set_address_family(AF_INET);  // IPv4: Google blocks this VPS's IPv6 location
         gemini.set_connection_timeout(5);
-        gemini.set_read_timeout(15);
+        gemini.set_read_timeout(25);
         httplib::Headers headers = {{"x-goog-api-key", apiKey}};
         auto result = gemini.Post("/v1beta/models/" + MODEL + ":generateContent", headers,
                                   buildGeminiRequest(body["query"], library).dump(),
                                   "application/json");
 
         if (!result)
+        {
+            cout << "Gemini unreachable: " << httplib::to_string(result.error()) << "\n";
             return sendError(res, 502, "The AI service could not be reached. Please try again later.");
+        }
         if (result->status == 429)
             return sendError(res, 503, "The AI service is at its free-tier limit. Please wait a minute and try again.");
         if (result->status != 200)
@@ -510,7 +513,7 @@ extern "C" EMSCRIPTEN_KEEPALIVE void startSearch(const char* text)
     attr.requestHeaders = headers;
     attr.requestData = requestBody.c_str();
     attr.requestDataSize = requestBody.size();
-    attr.timeoutMSecs = 20000;
+    attr.timeoutMSecs = 30000;
     attr.onsuccess = onSuccess;
     attr.onerror = onError;
     emscripten_fetch(&attr, "/api/search");
