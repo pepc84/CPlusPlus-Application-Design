@@ -356,6 +356,8 @@ void sendError(httplib::Response& res, int status, string message)
 
 int main()
 {
+    cout << unitbuf;  // print log lines right away (they go to journalctl)
+
     const char* key = getenv("GEMINI_API_KEY");
     if (key == nullptr || string(key).empty())
     {
@@ -391,6 +393,7 @@ int main()
 
         // AI integration: AI Service / Model
         httplib::Client gemini(geminiUrl);
+        gemini.set_address_family(AF_INET);  // IPv4: Google blocks this VPS's IPv6 location
         gemini.set_connection_timeout(5);
         gemini.set_read_timeout(15);
         httplib::Headers headers = {{"x-goog-api-key", apiKey}};
