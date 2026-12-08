@@ -14,14 +14,14 @@ The application displays an error message when invalid input is entered and allo
 
 ## Module 09: AI Integration
 
-I propose adding an AI-powered search feature.
+I added a real AI-powered search feature to my Library Management System using Google Gemini. Try it at https://cis25.pepc84.com
 
-1. What it does: Allows users to search for records using normal sentences instead of exact IDs.
-2. Data needed: Record IDs and names.
-3. What the user sees: The user enters a search request and sees matching records.
-4. Where AI fits: The application sends the request and record data to an AI model, receives the result, validates it, and displays it.
+1. What it does: Allows users to search for books using normal sentences, such as "Find books written by Tolkien" or "Show me books about programming", instead of exact book numbers.
+2. Data needed: The user's sentence and the list of authors from books.txt. Gemini may only pick an author from that list, plus up to 3 words that must be in the title.
+3. What the user sees: The user enters a search request on the web page, sees "Searching...", then sees how Gemini understood the request and the matching books. If the server is unavailable or busy, an error message is shown.
+4. Where AI fits: The C++ application runs in the browser (WebAssembly) and sends the request to my C++ server on my VPS. The server keeps the Gemini API key and asks Gemini to turn the sentence into search filters (structured JSON). The C++ code validates the result, and the Library searches its real book records and displays them.
 
-A mock version can simulate this feature without using a real AI service.
+Gemini only interprets the request. The C++ code validates everything and does the actual search, so the AI cannot invent books. Everything is in one file, main.cpp, which builds the console app (g++), the web app (em++) and the server (g++ -DSERVER).
 
 ## Module 10: The Future of Application Development with AI
 
