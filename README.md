@@ -21,7 +21,24 @@ I propose adding an AI-powered search feature.
 4. Where AI fits: The application sends the request and record data to an AI model, receives the result, validates it, and displays it.
 
 A mock version can simulate this feature without using a real AI service.
+## Module 10: The Future of Application Development with AI
 
+Five years from now, my Library Management System could use AI to make managing books and helping users easier.
+
+**Three tasks AI could automate:**
+
+1. **Book recommendations:** AI could recommend books to users based on their previous borrowing history and interests.
+2. **Searching for books:** AI could understand normal sentences and help users find books without needing to enter an exact title or author.
+3. **Inventory management:** AI could monitor book records, identify missing or low-stock books, and suggest which books should be ordered.
+
+**Two tasks developers should remain responsible for:**
+
+1. **Security and user privacy:** Developers should make sure user information and borrowing records are protected. AI-generated changes should be reviewed before being implemented.
+2. **Testing and final decisions:** Developers should test the application, verify that AI features work correctly, and decide which changes should be included.
+
+**Conclusion:**
+
+AI could make the Library Management System more useful by automating repetitive tasks and helping users find books. However, human developers should remain responsible for security, testing, and important decisions to make sure the application is reliable.
 ## Module 12: PyTorch Research
 
 I researched PyTorch, an open-source machine learning framework used to build and train AI models.
